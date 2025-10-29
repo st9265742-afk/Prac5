@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <title>Магазин</title>
+</head>
+<body>
+
+<input type="radio" name="view" id="grid-view" checked hidden>
+<label for="grid-view" class="switch-btn">🔳 Плитка</label>
+
+<input type="radio" name="view" id="list-view" hidden>
+<label for="list-view" class="switch-btn">📋 Список</label>
+
+<div class="products">
+
+    <div class="product-card">
+        <img src="images/image1.png" alt="">
+        <div class="product-info">
+            <a class="product-name" href="#">Відеокарта ASUS PCI-Ex GeForce RTX 5060 Dual OC Edition 8GB GDDR7 (128bit) (2565/28000) (HDMI, 3 x DisplayPort) (DUAL-RTX5060-O8G)</a>
+            <span class="category">Відеокарти</span>
+            <div class="rating">★★★★☆</div>
+            <div class="price">17 099 грн.</div>
+            <p class="desc">ASUS Dual GeForce RTX 5060 поєднує потужну систему охолодження з широкою сумісністю. Удосконалені технології охолодження, запозичені з флагманських моделей відеокарт, включають два вентилятори Axial-tech, які оптимізують повітряний потік до радіатора.</p>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/image2.png" alt="">
+        <div class="product-info">
+            <a class="product-name" href="#">Материнська плата Asus TUF Gaming B850-PLUS Wi-Fi (sAM5, AMD B850, PCI-Ex16)</a>
+            <span class="category">Материнські плати</span>
+            <div class="rating">★★★☆☆</div>
+            <div class="price">10 499 грн.</div>
+            <p class="desc">ASUS TUF GAMING B850-PLUS WIFI увібрала в себе всі основні елементи новітніх процесорів AMD Ryzen і поєднала їх з ігровими функціями та перевіреною довговічністю.</p>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/image3.png" alt="">
+        <div class="product-info">
+            <a class="product-name" href="#">Клавіатура дротова Logitech K120 USB UKR OEM (920-002643)</a>
+            <span class="category">Клавіатури</span>
+            <div class="rating">★★★★☆</div>
+            <div class="price">799 грн.</div>
+            <p class="desc">У кожного завдання є просте рішення. Ось чому ця повнорозмірна клавіатура - то що треба. Це надійний і міцний пристрій з цифровою панеллю і практичною конструкцією, який відразу готовий до роботи без додаткової настройки. Досить підключити цю провідну клавіатуру до USB-порту - і можна починати працювати.</p>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/image4.png" alt="">
+        <div class="product-info">
+            <a class="product-name" href="#">Процесор AMD Ryzen 7 7800X3D 4.2GHz/96MB (100-000000910) sAM5 Tray</a>
+            <span class="category">Процесори</span>
+            <div class="rating">★★★★★</div>
+            <div class="price">15 799 грн.</div>
+            <p class="desc">Цей найкращий у світі процесор для настільних ПК гарантує чудову продуктивність в іграх.</p>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/image5.png" alt="">
+        <div class="product-info">
+            <a class="product-name" href="#">SSD диск Kingston SSDNow A400 480GB 2.5» SATAIII 3D V-NAND (SA400S37/480G)</a>
+            <span class="category">SSD</span>
+            <div class="rating">★★★★☆</div>
+            <div class="price">1 889 грн.</div>
+            <p class="desc">Надійний та якісний SSD, що дозволяє із мінімальними витратами підвищити продуктивність домашнього або офісного ноутбука чи ПК та використовувати всі можливості сучасних програм та додатків.</p>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/image6.png" alt="">
+        <div class="product-info">
+            <a class="product-name" href="#">Оперативна пам’ять Kingston Fury DDR4-3200 16384MB PC4-25600 (Kit of 2x8192) Beast Black (KF432C16BBK2/16)</a>
+            <span class="category">Оперативна пам'ять</span>
+            <div class="rating">★★★★☆</div>
+            <div class="price">2 999 грн.</div>
+            <p class="desc">Неймовірно надійні та довговічні модулі оперативної пам'яті з чудовими показниками робочої частоти й ефективними схемами таймінгів, здатні підняти ігрову або робочу систему на новий рівень, забезпечуючи істотний приріст продуктивності в іграх, редагуванні відео та рендерів, розв'язанні інших завдань із високими системними вимогами - надійний і потужний апгрейд для систем на базі процесорів Intel або AMD.</p>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/image7.png" alt="">
+        <div class="product-info">
+            <a class="product-name" href="#">Блок живлення Gigabyte 850W 80+ Gold (GP-UD850GM PG5)</a>
+            <span class="category">Блоки живлення</span>
+            <div class="rating">★★★★☆</div>
+            <div class="price">5 299 грн.</div>
+            <p class="desc">UD850GM PCIE 5.0 має 16-контактний роз'єм і поставляється з високоякісним власним 16-контактним кабелем, який дозволяє використовувати PSU з відеокартою PCIe Gen 5.0. Цей кабель підтримує 600 Вт живлення графічної плати.</p>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/image8.png" alt="">
+        <div class="product-info">
+            <a class="product-name" href="#">Жорсткий диск Western Digital Purple 1TB 64MB 5400rpm WD10PURZ 3.5 SATA III</a>
+            <span class="category">Жорсткі диски та дискові масиви</span>
+            <div class="rating">★★★★★</div>
+            <div class="price">2 919 грн.</div>
+            <p class="desc">Накопичувачі WD Purple призначені для цілодобової роботи за підвищених температур у системах безпеки та спостереження. Вони забезпечують надійний і якісний запис та відтворення відео завжди, коли це необхідно.</p>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/image9.png" alt="">
+        <div class="product-info">
+            <a class="product-name" href="#">Миша Logitech G102 Lightsync USB Black (910-005823)</a>
+            <span class="category">Ігрові миші</span>
+            <div class="rating">★★★☆☆</div>
+            <div class="price">1 199 грн.</div>
+            <p class="desc">Миша G102 сумісна з будь-якою операційною системою, але для максимально ефективного використання пристрою рекомендується завантажити безкоштовне програмне забезпечення. Його використання і налаштування не викликають труднощів. ПЗ Logitech G HUB — це комплексне рішення, яке дозволяє здійснювати повне індивідуальне налаштування підсвітки, чутливості та команд кнопок миші G102.</p>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/image10.png" alt="">
+        <div class="product-info">
+            <a class="product-name" href="#">Ігрова поверхня RZTK Kylym 900x400x4 мм</a>
+            <span class="category">Ігрові поверхні</span>
+            <div class="rating">★★★★☆</div>
+            <div class="price">329 грн.</div>
+            <p class="desc">Ігрова поверхня RZTK Kylym 900x400x4 мм ідеально підходить як для ігрових баталій за персональним комп'ютером, так і для щоденної роботи в офісі. Поверхня типу Control дозволяє працювати за комп'ютером тривалий час, не даючи руці втомлюватися від надмірного тертя об поверхню. Водночас цей тип поверхні не дозволяє мишці робити занадто різкі рухи, що забезпечує можливість максимально точної роботи за комп'ютером і чітко контролювати кожен рух в ігровому процесі будь-якого жанру.</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
