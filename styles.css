@@ -114,3 +114,28 @@ body {
     background: #38a213;
     color: white;
 }
+
+.star{
+    direction: rtl;
+    text-align: left;
+}
+
+.star label::after{
+    content: "\2606";
+    color: gold;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.star input:checked~label::after{
+    content: "\2605";
+}
+.star :hover input~label::after{
+    content: "\2606";
+}
+.star input:hover~label::after{
+    content: "\2605";
+}
+.star input{
+    display: none;
+}
