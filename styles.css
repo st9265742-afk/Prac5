@@ -11,17 +11,19 @@ body {
 }
 
 .products {
-    display: flex;
-    flex-wrap: wrap;
+    display: inline-block;
+    inline-size: wrap;
     gap: 15px;
 }
 
 .product-card {
+    display: inline-block;
+    vertical-align: top; 
     background: white;
     border-radius: 8px;
     padding: 10px;
     width: 260px;      
-    flex: 0 0 260px;
+    inline-size: 0 0 260px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.2);
     transition: transform 0.2s, box-shadow 0.2s;
 }
@@ -77,7 +79,7 @@ body {
 
 #list-view:checked ~ .products .product-card {
     width: 100%;
-    display: flex;
+    display: inline-block;
 }
 
 #list-view:checked ~ .products .product-card img {
